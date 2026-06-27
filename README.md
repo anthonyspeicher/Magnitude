@@ -1,1 +1,1 @@
-# Magnitude - a vector database
+# Aero - a vector database
